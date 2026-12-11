@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating a Contact form using HTML</title>
+</head>
+<body>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" name="name" id="name" placeholder="Enter name..."></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" name="email" id="email" placeholder="Enter email..."></td>
+            </tr>
+            <tr>
+                <td><label for="pass">Password:</label></td>
+                <td><input type="password" name="password" id="pass" placeholder="Enter password..."></td>
+            </tr>
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" name="age" id="age" min="18" max="40" placeholder="Enter age..."></td>
+            </tr>
+            <tr>
+                <td><label for="dob">DoB:</label></td>
+                <td><input type="date" name="dob" id="dob" min="2000-02-14" max="2026-02-14"></td>
+            </tr>
+            <tr>
+                <td><label for="subtime">Submission Time:</label></td>
+                <td><input type="time" name="subtime" id="subtime"></td>
+            </tr>
+            <tr>
+                <td><label for="tel">Telephone No:</label></td>
+                <td><input type="tel" name="tel" id="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"></td>
+            </tr>
+            <tr>
+                <td><label for="range">Drag your range (1-100):</label></td>
+                <td><input type="range" name="range" id="range" min="1" max="100"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
