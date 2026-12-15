@@ -40,6 +40,79 @@
                 <td><label for="range">Drag your range (1-100):</label></td>
                 <td><input type="range" name="range" id="range" min="1" max="100"></td>
             </tr>
+            <tr>
+                <td><label for="">Gender:</label></td>
+                <td>
+                    <input type="radio" name="gender" id="" value="0">Female
+                    <input type="radio" name="gender" id="" value="1" checked>Male
+                    <input type="radio" name="gender" id="" value="2">Other
+                <td>
+            </tr>
+            <tr>
+                <td><label for="">Hobbies</label></td>
+                <td>
+                    <input type="checkbox" name="hobb1" id="" value="0"> Playing Soccer
+                    <input type="checkbox" name="hobb2" id="" value="1"> Eating Food
+                    <input type="checkbox" name="hobb3" id="" value="2"> Reading
+                    <input type="checkbox" name="hobb4" id="" value="3"> Gaming
+                    <input type="checkbox" name="hobb5" id="" value="4"> Dancing
+                    <input type="checkbox" name="hobb6" id="" value="5"> Painting
+                    <input type="checkbox" name="hobb7" id="" value="6"> Cycling
+                    <input type="checkbox" name="hobb8" id="" value="7"> Watching TikTok
+                </td>
+            </tr>
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td>
+                    <textarea name="address" id="address" cols="25" rows="5"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="program">Program:</label></td>
+                <td>
+                    <select name="" id="program">
+                        <option value="0">Select your Program</option>
+                        <option value="education">Education</option>
+                        <option value="science">Science</option>
+                        <option value="humanities">Humanities</option>
+                        <option value="management">Management</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="photo">Photo:</label></td>
+                <td><input type="file" name="profile" id="photo"></td>
+            </tr>
+            <tr>
+                <td><label for="color">Pick a color:</label></td>
+                <td><input type="color" name="color" id="color"></td>
+            </tr>
+            <tr>
+                <td><label for="team">Select your Team:</label></td>
+                <td>
+                    <input type="text" name="team" id="team" list="npl-teams">
+                    <datalist id="npl-teams">
+                        <option value="karnaliyaks">
+                        <option value="janakpurbolts">
+                        <option value="pokharaavengers">
+                        <option value="sudurpaschimroyals">
+                        <option value="kathmandugorkhas">
+                        <option value="chitwanrhinos">
+                        <option value="biratnagarkings">
+                        <option value="lumbinilions">
+                    </datalist>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="hfield">This is hidden field</label></td>
+                <td><input type="hidden" name="hiddenField" value="hiddenValue"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
         </table>
     </form>
 </body>
