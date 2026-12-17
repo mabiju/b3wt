@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline CSS Best Use</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        #boxWrapper{
+            width: 1200px;
+            height: 200px;
+            background-color: aqua;
+            margin: 0 auto;
+        }
+        .box{
+            width: 400px;
+            height: 200px;
+            /* background-color: blueviolet; */
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <div id="boxWrapper">
+        <div class="box" style="background-color: red;">Box One</div>
+        <div class="box" style="background-color: green;">Box Two</div>
+        <div class="box" style="background-color: blue;">Box Three</div>
+    </div>
+</body>
+</html>
